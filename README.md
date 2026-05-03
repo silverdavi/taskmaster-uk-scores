@@ -109,6 +109,12 @@ score data and is not affiliated with or endorsed by the rights holders.
 
 If you use the data in a publication or post, a link back to this repo is appreciated.
 
+## Requests, corrections, ideas
+
+- **Want a new column / field / coverage?** Open a [feature request](https://github.com/silverdavi/taskmaster-uk-scores/issues/new?template=feature_request.yml).
+- **Spotted a wrong score or typo?** File a [data correction](https://github.com/silverdavi/taskmaster-uk-scores/issues/new?template=data_correction.yml).
+- **General chat / "have you considered…?"** drop into [Discussions](https://github.com/silverdavi/taskmaster-uk-scores/discussions).
+
 ## Licence
 
 Released under the [Creative Commons Attribution-ShareAlike 4.0 International

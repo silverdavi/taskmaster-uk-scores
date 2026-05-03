@@ -1,0 +1,27 @@
+name: Feature / data request
+description: Suggest a new column, table, derived field, or coverage extension.
+title: "[request] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What would you like added?
+      description: e.g. "task descriptions", "task durations", "Series 21 scores", "guest judges", "prize task descriptions"…
+      placeholder: A short description of the field, table, or coverage you'd like.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is it useful?
+      description: A sentence or two on what you'd do with it. Helps me prioritise.
+    validations:
+      required: false
+  - type: textarea
+    id: source
+    attributes:
+      label: Known source (optional)
+      description: If you know where the data lives (a wiki page, fan site, official PDF, etc.), drop a link.
+    validations:
+      required: false

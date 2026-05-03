@@ -1,0 +1,31 @@
+name: Data correction
+description: Report a wrong score, wrong contestant, mis-flagged task, etc.
+title: "[fix] "
+labels: ["bug", "data"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Where is the error?
+      description: e.g. "Series 9, Episode 3, task 2 — Mathew Baynton's score"
+    validations:
+      required: true
+  - type: input
+    id: current
+    attributes:
+      label: What does the dataset currently say?
+    validations:
+      required: true
+  - type: input
+    id: correct
+    attributes:
+      label: What should it say?
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source / evidence
+      description: Link to the wiki, screenshot, episode timestamp, anything that helps verify.
+    validations:
+      required: false

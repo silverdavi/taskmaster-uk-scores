@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: General discussion / questions
+    url: https://github.com/silverdavi/taskmaster-uk-scores/discussions
+    about: For "how do I…?", "have you considered…?" and other open-ended chat, please use Discussions.
