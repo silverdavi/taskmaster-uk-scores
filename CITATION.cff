@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Taskmaster UK per-task scoring dataset (Series 1–20, CoC 1–4, NYT 1–6)"
+message: "If you use this dataset, please cite it as below."
+type: dataset
+version: "2026-05"
+date-released: "2026-05-03"
+license: CC-BY-SA-4.0
+keywords:
+  - taskmaster
+  - taskmaster-uk
+  - comedy
+  - game-show
+  - rankings
+  - plackett-luce
+abstract: >
+  Per-task scoring data for every scored task on Taskmaster UK
+  (Series 1–20, Champion of Champions 1–4, New Year Treats 1–6).
+  Compiled from the Taskmaster Fandom Wiki, cross-checked against
+  tdlm.fly.dev. Released as tidy CSVs and a SQLite database.
