@@ -1,16 +1,16 @@
 # Taskmaster (UK) per-task scoring dataset
 
 A research-friendly dataset of every scored task on **Taskmaster UK** —
-**Series 1–20**, **Champion of Champions 1–4**, and **New Year Treat 6** (2026)
+**Series 1–20**, **Champion of Champions 1–4**, and **New Year Treats 1–6**
 — with the score each contestant received on each individual task.
 
 | | |
 |---|---|
-| Coverage | Series 1–20, CoC 1–4, NYT 6 |
-| Tasks | 990 |
-| Contestants | 110 unique |
-| Per-task scored rows | 4,950 |
-| Last broadcast covered | Series 20 (2025) + Series 21 partial |
+| Coverage | Series 1–20, CoC 1–4, NYT 1–6 |
+| Tasks | 1,019 |
+| Contestants | 130 unique |
+| Per-task scored rows | 5,095 |
+| Last broadcast covered | New Year Treat 6 (January 2026) |
 | Format | CSV, SQLite |
 | Licence | [CC BY-SA 4.0](LICENSE) |
 
@@ -24,24 +24,28 @@ Other public sources are either incomplete, out of date, or only have per-episod
 | [`taskmaster.info`](https://taskmaster.info) | full | rendered HTML only, no bulk download |
 | [Kaggle "Comedians Challenged"](https://www.kaggle.com/datasets/sujaykapadnis/comedians-challenged-ridiculous-taskmaster-ds) | up to ~Series 15 | static |
 | [Channel 4 / `taskmaster.tv` leaderboards](https://taskmaster.tv/leaderboards) | per-series totals only | no per-task data |
-| **This dataset** | Series 1–20, CoC 1–4, NYT 6 | per-task, tidy CSV + SQLite |
+| **This dataset** | Series 1–20, CoC 1–4, NYT 1–6 | per-task, tidy CSV + SQLite |
 
-## Known gaps
+## New Year Treats
 
-New Year Treats 1–5 (2021–2025) are not included yet. Versions before December 2026
-listed them, but those rows were copies of New Year Treat 6 and have been removed
-([#1](https://github.com/silverdavi/taskmaster-uk-scores/issues/1)). The remaining
-`task_id` values are unchanged, so 980–1034 are unused.
+- Versions before December 2026 had copies of New Year Treat 6 under New Year Treats
+  1–5 ([#1](https://github.com/silverdavi/taskmaster-uk-scores/issues/1)). Those
+  now hold the real 2021–2025 specials, as `task_id` 980–1008. IDs 1009–1034 are unused.
+- In New Year Treats 1–5, a disqualification is scored 0, and tasks in several parts have
+  one row per part (`4a`, `4b`). When a task's parts share one score, it is on the first
+  part and the others are blank. In the rest of the dataset a disqualification is blank.
+- In New Year Treat 2, Alan Davies stood in for Jonnie Peacock in the studio. The points
+  are listed under Jonnie Peacock, as in the show.
 
 ## Files
 
 ```
 data/
-├── scores_long.csv   # 4,950 rows: one (task, contestant) per row  ← main file
-├── scores_wide.csv   #   990 rows: one task per row, contestants in seat columns
-├── tasks.csv         #   990 rows: task metadata + flags
-├── episodes.csv      #   189 rows: per-episode totals as printed in the official tables
-├── series.csv        #    25 rows: series / special metadata
+├── scores_long.csv   # 5,095 rows: one (task, contestant) per row  ← main file
+├── scores_wide.csv   # 1,019 rows: one task per row, contestants in seat columns
+├── tasks.csv         # 1,019 rows: task metadata + flags
+├── episodes.csv      #   194 rows: per-episode totals as printed in the official tables
+├── series.csv        #    30 rows: series / special metadata
 └── taskmaster.sqlite # SQLite with tables: series, tasks, scores
 ```
 
@@ -110,7 +114,8 @@ df = pd.read_sql("SELECT * FROM scores WHERE series='Series 9'", con)
 ## Source and attribution
 
 Compiled from the [Taskmaster Fandom Wiki](https://taskmaster.fandom.com/) (CC BY-SA 3.0),
-cross-checked against [`tdlm.fly.dev`](https://tdlm.fly.dev/taskmaster) for Series 1–16.
+cross-checked against [`tdlm.fly.dev`](https://tdlm.fly.dev/taskmaster) for Series 1–16
+and the [British Comedy Guide](https://www.comedy.co.uk/tv/taskmaster/episodes/) for New Year Treats 1–5.
 The show *Taskmaster* is © Avalon Television. This dataset contains only factual
 score data and is not affiliated with or endorsed by the rights holders.
 

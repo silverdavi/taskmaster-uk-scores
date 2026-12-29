@@ -4894,6 +4894,151 @@ task_id,series,episode_num,episode_title,task_num,is_prize,is_live,is_tiebreak,c
 979,Champion of Champions 4,1,Put that on my gravestone.,5,0,1,0,Maisie Adam,5
 979,Champion of Champions 4,1,Put that on my gravestone.,5,0,1,0,Mathew Baynton,4
 979,Champion of Champions 4,1,Put that on my gravestone.,5,0,1,0,Sam Campbell,1
+980,New Year Treat 1,1,The fastest duck.,1,1,0,0,John Hannah,1
+980,New Year Treat 1,1,The fastest duck.,1,1,0,0,Krishnan Guru-Murthy,2
+980,New Year Treat 1,1,The fastest duck.,1,1,0,0,Nicola Coughlan,4
+980,New Year Treat 1,1,The fastest duck.,1,1,0,0,Rylan Clark-Neal,3
+980,New Year Treat 1,1,The fastest duck.,1,1,0,0,Shirley Ballas,5
+981,New Year Treat 1,1,The fastest duck.,2,0,0,0,John Hannah,2
+981,New Year Treat 1,1,The fastest duck.,2,0,0,0,Krishnan Guru-Murthy,3
+981,New Year Treat 1,1,The fastest duck.,2,0,0,0,Nicola Coughlan,1
+981,New Year Treat 1,1,The fastest duck.,2,0,0,0,Rylan Clark-Neal,5
+981,New Year Treat 1,1,The fastest duck.,2,0,0,0,Shirley Ballas,4
+982,New Year Treat 1,1,The fastest duck.,3,0,0,0,John Hannah,3
+982,New Year Treat 1,1,The fastest duck.,3,0,0,0,Krishnan Guru-Murthy,4
+982,New Year Treat 1,1,The fastest duck.,3,0,0,0,Nicola Coughlan,2
+982,New Year Treat 1,1,The fastest duck.,3,0,0,0,Rylan Clark-Neal,5
+982,New Year Treat 1,1,The fastest duck.,3,0,0,0,Shirley Ballas,1
+983,New Year Treat 1,1,The fastest duck.,4a,0,0,0,John Hannah,5
+983,New Year Treat 1,1,The fastest duck.,4a,0,0,0,Krishnan Guru-Murthy,4
+983,New Year Treat 1,1,The fastest duck.,4a,0,0,0,Nicola Coughlan,0
+983,New Year Treat 1,1,The fastest duck.,4a,0,0,0,Rylan Clark-Neal,0
+983,New Year Treat 1,1,The fastest duck.,4a,0,0,0,Shirley Ballas,3
+984,New Year Treat 1,1,The fastest duck.,4b,0,0,0,John Hannah,
+984,New Year Treat 1,1,The fastest duck.,4b,0,0,0,Krishnan Guru-Murthy,
+984,New Year Treat 1,1,The fastest duck.,4b,0,0,0,Nicola Coughlan,
+984,New Year Treat 1,1,The fastest duck.,4b,0,0,0,Rylan Clark-Neal,0
+984,New Year Treat 1,1,The fastest duck.,4b,0,0,0,Shirley Ballas,
+985,New Year Treat 1,1,The fastest duck.,5a,0,1,0,John Hannah,-1
+985,New Year Treat 1,1,The fastest duck.,5a,0,1,0,Krishnan Guru-Murthy,-1
+985,New Year Treat 1,1,The fastest duck.,5a,0,1,0,Nicola Coughlan,-1
+985,New Year Treat 1,1,The fastest duck.,5a,0,1,0,Rylan Clark-Neal,0
+985,New Year Treat 1,1,The fastest duck.,5a,0,1,0,Shirley Ballas,-1
+986,New Year Treat 1,1,The fastest duck.,5b,0,1,0,John Hannah,0
+986,New Year Treat 1,1,The fastest duck.,5b,0,1,0,Krishnan Guru-Murthy,0
+986,New Year Treat 1,1,The fastest duck.,5b,0,1,0,Nicola Coughlan,4
+986,New Year Treat 1,1,The fastest duck.,5b,0,1,0,Rylan Clark-Neal,0
+986,New Year Treat 1,1,The fastest duck.,5b,0,1,0,Shirley Ballas,5
+987,New Year Treat 2,1,Basic recipe 28.,1,1,0,0,Adrian Chiles,3
+987,New Year Treat 2,1,Basic recipe 28.,1,1,0,0,Claudia Winkleman,1
+987,New Year Treat 2,1,Basic recipe 28.,1,1,0,0,Jonnie Peacock,4
+987,New Year Treat 2,1,Basic recipe 28.,1,1,0,0,Lady Leshurr,5
+987,New Year Treat 2,1,Basic recipe 28.,1,1,0,0,Sayeeda Warsi,2
+988,New Year Treat 2,1,Basic recipe 28.,2,0,0,0,Adrian Chiles,5
+988,New Year Treat 2,1,Basic recipe 28.,2,0,0,0,Claudia Winkleman,2
+988,New Year Treat 2,1,Basic recipe 28.,2,0,0,0,Jonnie Peacock,0
+988,New Year Treat 2,1,Basic recipe 28.,2,0,0,0,Lady Leshurr,3
+988,New Year Treat 2,1,Basic recipe 28.,2,0,0,0,Sayeeda Warsi,4
+989,New Year Treat 2,1,Basic recipe 28.,3,0,0,0,Adrian Chiles,5
+989,New Year Treat 2,1,Basic recipe 28.,3,0,0,0,Claudia Winkleman,0
+989,New Year Treat 2,1,Basic recipe 28.,3,0,0,0,Jonnie Peacock,4
+989,New Year Treat 2,1,Basic recipe 28.,3,0,0,0,Lady Leshurr,0
+989,New Year Treat 2,1,Basic recipe 28.,3,0,0,0,Sayeeda Warsi,0
+990,New Year Treat 2,1,Basic recipe 28.,4,0,0,0,Adrian Chiles,5
+990,New Year Treat 2,1,Basic recipe 28.,4,0,0,0,Claudia Winkleman,1
+990,New Year Treat 2,1,Basic recipe 28.,4,0,0,0,Jonnie Peacock,4
+990,New Year Treat 2,1,Basic recipe 28.,4,0,0,0,Lady Leshurr,3
+990,New Year Treat 2,1,Basic recipe 28.,4,0,0,0,Sayeeda Warsi,2
+991,New Year Treat 2,1,Basic recipe 28.,5a,0,1,0,Adrian Chiles,4
+991,New Year Treat 2,1,Basic recipe 28.,5a,0,1,0,Claudia Winkleman,2
+991,New Year Treat 2,1,Basic recipe 28.,5a,0,1,0,Jonnie Peacock,3
+991,New Year Treat 2,1,Basic recipe 28.,5a,0,1,0,Lady Leshurr,1
+991,New Year Treat 2,1,Basic recipe 28.,5a,0,1,0,Sayeeda Warsi,5
+992,New Year Treat 2,1,Basic recipe 28.,5b,0,1,0,Adrian Chiles,
+992,New Year Treat 2,1,Basic recipe 28.,5b,0,1,0,Claudia Winkleman,
+992,New Year Treat 2,1,Basic recipe 28.,5b,0,1,0,Jonnie Peacock,
+992,New Year Treat 2,1,Basic recipe 28.,5b,0,1,0,Lady Leshurr,
+992,New Year Treat 2,1,Basic recipe 28.,5b,0,1,0,Sayeeda Warsi,
+993,New Year Treat 3,1,That's a swizz.,1,1,0,0,Amelia Dimoldenberg,3
+993,New Year Treat 3,1,That's a swizz.,1,1,0,0,Carol Vorderman,4
+993,New Year Treat 3,1,That's a swizz.,1,1,0,0,Greg James,1
+993,New Year Treat 3,1,That's a swizz.,1,1,0,0,Mo Farah,5
+993,New Year Treat 3,1,That's a swizz.,1,1,0,0,Rebecca Lucy Taylor,2
+994,New Year Treat 3,1,That's a swizz.,2,0,0,0,Amelia Dimoldenberg,3
+994,New Year Treat 3,1,That's a swizz.,2,0,0,0,Carol Vorderman,4
+994,New Year Treat 3,1,That's a swizz.,2,0,0,0,Greg James,5
+994,New Year Treat 3,1,That's a swizz.,2,0,0,0,Mo Farah,2
+994,New Year Treat 3,1,That's a swizz.,2,0,0,0,Rebecca Lucy Taylor,1
+995,New Year Treat 3,1,That's a swizz.,3,0,0,0,Amelia Dimoldenberg,2
+995,New Year Treat 3,1,That's a swizz.,3,0,0,0,Carol Vorderman,1
+995,New Year Treat 3,1,That's a swizz.,3,0,0,0,Greg James,4
+995,New Year Treat 3,1,That's a swizz.,3,0,0,0,Mo Farah,3
+995,New Year Treat 3,1,That's a swizz.,3,0,0,0,Rebecca Lucy Taylor,4
+996,New Year Treat 3,1,That's a swizz.,4,0,0,0,Amelia Dimoldenberg,1
+996,New Year Treat 3,1,That's a swizz.,4,0,0,0,Carol Vorderman,2
+996,New Year Treat 3,1,That's a swizz.,4,0,0,0,Greg James,3
+996,New Year Treat 3,1,That's a swizz.,4,0,0,0,Mo Farah,5
+996,New Year Treat 3,1,That's a swizz.,4,0,0,0,Rebecca Lucy Taylor,4
+997,New Year Treat 3,1,That's a swizz.,5,0,1,0,Amelia Dimoldenberg,5
+997,New Year Treat 3,1,That's a swizz.,5,0,1,0,Carol Vorderman,3
+997,New Year Treat 3,1,That's a swizz.,5,0,1,0,Greg James,1
+997,New Year Treat 3,1,That's a swizz.,5,0,1,0,Mo Farah,5
+997,New Year Treat 3,1,That's a swizz.,5,0,1,0,Rebecca Lucy Taylor,3
+998,New Year Treat 4,1,Huh?,1,1,0,0,Deborah Meaden,1
+998,New Year Treat 4,1,Huh?,1,1,0,0,Kojey Radical,5
+998,New Year Treat 4,1,Huh?,1,1,0,0,Lenny Rush,5
+998,New Year Treat 4,1,Huh?,1,1,0,0,Steve Backshall,3
+998,New Year Treat 4,1,Huh?,1,1,0,0,Zoe Ball,2
+999,New Year Treat 4,1,Huh?,2,0,0,0,Deborah Meaden,5
+999,New Year Treat 4,1,Huh?,2,0,0,0,Kojey Radical,1
+999,New Year Treat 4,1,Huh?,2,0,0,0,Lenny Rush,2
+999,New Year Treat 4,1,Huh?,2,0,0,0,Steve Backshall,4
+999,New Year Treat 4,1,Huh?,2,0,0,0,Zoe Ball,3
+1000,New Year Treat 4,1,Huh?,3,0,0,0,Deborah Meaden,1
+1000,New Year Treat 4,1,Huh?,3,0,0,0,Kojey Radical,5
+1000,New Year Treat 4,1,Huh?,3,0,0,0,Lenny Rush,3
+1000,New Year Treat 4,1,Huh?,3,0,0,0,Steve Backshall,2
+1000,New Year Treat 4,1,Huh?,3,0,0,0,Zoe Ball,4
+1001,New Year Treat 4,1,Huh?,4,0,0,0,Deborah Meaden,3
+1001,New Year Treat 4,1,Huh?,4,0,0,0,Kojey Radical,2
+1001,New Year Treat 4,1,Huh?,4,0,0,0,Lenny Rush,4
+1001,New Year Treat 4,1,Huh?,4,0,0,0,Steve Backshall,5
+1001,New Year Treat 4,1,Huh?,4,0,0,0,Zoe Ball,1
+1002,New Year Treat 4,1,Huh?,5,0,1,0,Deborah Meaden,3
+1002,New Year Treat 4,1,Huh?,5,0,1,0,Kojey Radical,1
+1002,New Year Treat 4,1,Huh?,5,0,1,0,Lenny Rush,5
+1002,New Year Treat 4,1,Huh?,5,0,1,0,Steve Backshall,4
+1002,New Year Treat 4,1,Huh?,5,0,1,0,Zoe Ball,3
+1003,New Year Treat 5,1,412 steps.,1,1,0,0,David James,5
+1003,New Year Treat 5,1,412 steps.,1,1,0,0,Hannah Fry,4
+1003,New Year Treat 5,1,412 steps.,1,1,0,0,Martin Lewis,1
+1003,New Year Treat 5,1,412 steps.,1,1,0,0,Melanie Blatt,2
+1003,New Year Treat 5,1,412 steps.,1,1,0,0,Sue Johnston,5
+1004,New Year Treat 5,1,412 steps.,2a,0,0,0,David James,2
+1004,New Year Treat 5,1,412 steps.,2a,0,0,0,Hannah Fry,5
+1004,New Year Treat 5,1,412 steps.,2a,0,0,0,Martin Lewis,3
+1004,New Year Treat 5,1,412 steps.,2a,0,0,0,Melanie Blatt,1
+1004,New Year Treat 5,1,412 steps.,2a,0,0,0,Sue Johnston,4
+1005,New Year Treat 5,1,412 steps.,2b,0,0,0,David James,
+1005,New Year Treat 5,1,412 steps.,2b,0,0,0,Hannah Fry,
+1005,New Year Treat 5,1,412 steps.,2b,0,0,0,Martin Lewis,
+1005,New Year Treat 5,1,412 steps.,2b,0,0,0,Melanie Blatt,
+1005,New Year Treat 5,1,412 steps.,2b,0,0,0,Sue Johnston,
+1006,New Year Treat 5,1,412 steps.,3,0,0,0,David James,1
+1006,New Year Treat 5,1,412 steps.,3,0,0,0,Hannah Fry,3
+1006,New Year Treat 5,1,412 steps.,3,0,0,0,Martin Lewis,4
+1006,New Year Treat 5,1,412 steps.,3,0,0,0,Melanie Blatt,2
+1006,New Year Treat 5,1,412 steps.,3,0,0,0,Sue Johnston,5
+1007,New Year Treat 5,1,412 steps.,4,0,0,0,David James,0
+1007,New Year Treat 5,1,412 steps.,4,0,0,0,Hannah Fry,0
+1007,New Year Treat 5,1,412 steps.,4,0,0,0,Martin Lewis,3
+1007,New Year Treat 5,1,412 steps.,4,0,0,0,Melanie Blatt,5
+1007,New Year Treat 5,1,412 steps.,4,0,0,0,Sue Johnston,4
+1008,New Year Treat 5,1,412 steps.,5,0,1,0,David James,5
+1008,New Year Treat 5,1,412 steps.,5,0,1,0,Hannah Fry,4
+1008,New Year Treat 5,1,412 steps.,5,0,1,0,Martin Lewis,3
+1008,New Year Treat 5,1,412 steps.,5,0,1,0,Melanie Blatt,2
+1008,New Year Treat 5,1,412 steps.,5,0,1,0,Sue Johnston,1
 1035,New Year Treat 6,1,Welcome to my pumpathon.,1,1,0,0,Big Zuu,3
 1035,New Year Treat 6,1,Welcome to my pumpathon.,1,1,0,0,Jill Scott,3
 1035,New Year Treat 6,1,Welcome to my pumpathon.,1,1,0,0,Rose Ayling-Ellis,5
