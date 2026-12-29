@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Taskmaster UK per-task scoring dataset (Series 1–20, CoC 1–4, NYT 1–6)"
+title: "Taskmaster UK per-task scoring dataset (Series 1–20, CoC 1–4, NYT 6)"
 message: "If you use this dataset, please cite it as below."
 type: dataset
 version: "2026-05"
@@ -14,6 +14,6 @@ keywords:
   - plackett-luce
 abstract: >
   Per-task scoring data for every scored task on Taskmaster UK
-  (Series 1–20, Champion of Champions 1–4, New Year Treats 1–6).
+  (Series 1–20, Champion of Champions 1–4, New Year Treat 6).
   Compiled from the Taskmaster Fandom Wiki, cross-checked against
   tdlm.fly.dev. Released as tidy CSVs and a SQLite database.

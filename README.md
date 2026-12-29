@@ -1,15 +1,15 @@
 # Taskmaster (UK) per-task scoring dataset
 
 A research-friendly dataset of every scored task on **Taskmaster UK** —
-**Series 1–20**, **Champion of Champions 1–4**, and **New Year Treats 1–6**
+**Series 1–20**, **Champion of Champions 1–4**, and **New Year Treat 6** (2026)
 — with the score each contestant received on each individual task.
 
 | | |
 |---|---|
-| Coverage | Series 1–20, CoC 1–4, NYT 1–6 |
-| Tasks | 1,045 |
+| Coverage | Series 1–20, CoC 1–4, NYT 6 |
+| Tasks | 990 |
 | Contestants | 110 unique |
-| Per-task scored rows | 5,225 |
+| Per-task scored rows | 4,950 |
 | Last broadcast covered | Series 20 (2025) + Series 21 partial |
 | Format | CSV, SQLite |
 | Licence | [CC BY-SA 4.0](LICENSE) |
@@ -24,17 +24,24 @@ Other public sources are either incomplete, out of date, or only have per-episod
 | [`taskmaster.info`](https://taskmaster.info) | full | rendered HTML only, no bulk download |
 | [Kaggle "Comedians Challenged"](https://www.kaggle.com/datasets/sujaykapadnis/comedians-challenged-ridiculous-taskmaster-ds) | up to ~Series 15 | static |
 | [Channel 4 / `taskmaster.tv` leaderboards](https://taskmaster.tv/leaderboards) | per-series totals only | no per-task data |
-| **This dataset** | Series 1–20, CoC 1–4, NYT 1–6 | per-task, tidy CSV + SQLite |
+| **This dataset** | Series 1–20, CoC 1–4, NYT 6 | per-task, tidy CSV + SQLite |
+
+## Known gaps
+
+New Year Treats 1–5 (2021–2025) are not included yet. Versions before December 2026
+listed them, but those rows were copies of New Year Treat 6 and have been removed
+([#1](https://github.com/silverdavi/taskmaster-uk-scores/issues/1)). The remaining
+`task_id` values are unchanged, so 980–1034 are unused.
 
 ## Files
 
 ```
 data/
-├── scores_long.csv   # 5,225 rows: one (task, contestant) per row  ← main file
-├── scores_wide.csv   # 1,045 rows: one task per row, contestants in seat columns
-├── tasks.csv         # 1,045 rows: task metadata + flags
-├── episodes.csv      #   199 rows: per-episode totals as printed in the official tables
-├── series.csv        #    30 rows: series / special metadata
+├── scores_long.csv   # 4,950 rows: one (task, contestant) per row  ← main file
+├── scores_wide.csv   #   990 rows: one task per row, contestants in seat columns
+├── tasks.csv         #   990 rows: task metadata + flags
+├── episodes.csv      #   189 rows: per-episode totals as printed in the official tables
+├── series.csv        #    25 rows: series / special metadata
 └── taskmaster.sqlite # SQLite with tables: series, tasks, scores
 ```
 
@@ -43,7 +50,7 @@ data/
 | Column | Type | Description |
 | --- | --- | --- |
 | `task_id` | int | unique task id, joins to `tasks.task_id` |
-| `series` | text | e.g. `Series 20`, `Champion of Champions 4`, `New Year Treat 5` |
+| `series` | text | e.g. `Series 20`, `Champion of Champions 4`, `New Year Treat 6` |
 | `episode_num` | int | episode number within the series (1 for one-off specials) |
 | `episode_title` | text | episode title (Channel 4 broadcast name) |
 | `task_num` | text | usually `1`–`5`; `T` for tiebreak rows |
